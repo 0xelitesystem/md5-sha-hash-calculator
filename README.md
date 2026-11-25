@@ -1,8 +1,8 @@
-# Hash Generator
+# MD5 SHA Hash Calculator
 
 Compute MD5, SHA-1, SHA-256, and SHA-512 hashes from text or a file, entirely in your browser.
 
-**Live demo:** https://0xelitesystem.github.io/hash-generator/
+**Live demo:** https://0xelitesystem.github.io/md5-sha-hash-calculator/
 
 ## Use
 
@@ -27,8 +27,8 @@ Everything runs in your browser. Your text and files are hashed locally and neve
 Clone and open the file directly:
 
 ```
-git clone https://github.com/0xelitesystem/hash-generator.git
-cd hash-generator
+git clone https://github.com/0xelitesystem/md5-sha-hash-calculator.git
+cd md5-sha-hash-calculator
 ```
 
 Open `index.html` in any modern browser. To serve it over `http://localhost` (which guarantees SubtleCrypto is available), run:
@@ -53,5 +53,5 @@ MIT. See [LICENSE](LICENSE).
 
 ## Related
 
-- https://github.com/0xelitesystem/jwt-inspector
+- https://github.com/0xelitesystem/jwt-verify-in-browser
 - https://github.com/0xelitesystem/eeat-signals-reference
